@@ -1,0 +1,6 @@
+{
+  "name": "Daily Care",
+  "description": "Daily care application featuring scheduled doctor appointments, flexible daily reminders, a sleek user interface, and automatic persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
